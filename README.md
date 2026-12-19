@@ -13,6 +13,24 @@ pnpm dev
 
 Build locally with `pnpm build` (output in `dist/`).
 
+## Blog
+
+Posts live in `content/posts/` as Markdown files with front matter:
+
+```yaml
+---
+title: My post
+date: 2026-12-19
+description: A short summary shown on the blog index.
+tags: [engineering]
+# draft: true   # uncomment to keep it unpublished
+---
+```
+
+Push the file to `main` and the deploy workflow generates `/blog/` and
+`/blog/<slug>/` automatically. Titles, dates, descriptions and tags come from
+the front matter; the filename (or `slug:`) determines the URL.
+
 ## Customization
 
 - Content lives in `index.html`.
