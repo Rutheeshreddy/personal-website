@@ -1,13 +1,6 @@
 <!--
-  Hello!
-  -
-  Simplefolio is a clean and responsive portfolio template for Developers!
-  Created by Jacobo Martinez.
-  -
-  Github Repo: https://github.com/cobiwave/simplefolio/
-  Readme: https://github.com/cobiwave/simplefolio/README.md
-  -
-  For business & inquires, contact me -> jacobojavier98@gmail.com
+  Portfolio of Chittepu Rutheesh Reddy.
+  Based on Simplefolio by Jacobo Martinez: https://github.com/cobiwave/simplefolio
 -->
 <!doctype html>
 <html lang="en">
@@ -16,12 +9,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="/src/assets/favicon.png" />
 
-    <!-- Todo: put here your site title -->
-    <title>[Your name here] | Developer</title>
-    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
-    <meta name="keywords" content="[username], [name], skill" />
-    <!-- Todo: improve your SEO by adding a small description of you -->
-    <meta name="description" content="[Your name here] | Developer" />
+    <title>Rutheesh Reddy | Software Engineer</title>
+    <meta
+      name="keywords"
+      content="Rutheesh Reddy, Chittepu Rutheesh Reddy, software engineer, Salesforce, IIT Hyderabad, portfolio"
+    />
+    <meta
+      name="description"
+      content="Rutheesh Reddy is a software engineer at Salesforce and a CSE graduate from IIT Hyderabad. Projects, research and ways to get in touch."
+    />
 
     <!-- Marks that JS is available, so reveal animations can hide content before they run -->
     <script>
@@ -36,12 +32,8 @@
     />
     <link rel="stylesheet" href="/src/styles.css" />
     <script type="module" src="/src/main.js"></script>
-
-    <!-- Todo: remove the below script once you finish your portfolio -->
-    <script async defer src="https://buttons.github.io/buttons.js"></script>
   </head>
 
-  <!-- Todo: read the following HTML Todos to create your stunning portfolio website -->
   <body class="bg-paper font-sans text-ink antialiased md:text-lg" id="top">
     <!-- **** Hero Section **** -->
     <section
@@ -52,13 +44,18 @@
         class="mx-auto w-full max-w-7xl text-center md:text-left"
         data-reveal-group
       >
-        <!-- Todo: put your name and title here -->
         <h1
-          class="mb-10 text-display font-bold tracking-[-0.02em]"
+          class="mb-6 text-display font-bold tracking-[-0.02em]"
           data-reveal="hero-title"
         >
-          I'm ( Your name here )
+          I'm Rutheesh Reddy
         </h1>
+        <p
+          class="text-heading text-muted mb-10"
+          data-reveal="hero-subtitle"
+        >
+          Software engineer at Salesforce &middot; IIT Hyderabad, CSE '25
+        </p>
         <p data-reveal="hero-cta">
           <a class="btn btn-brand text-lg" href="#about">About me</a>
         </p>
@@ -76,9 +73,9 @@
           >
             <span class="text-muted">(01)</span> About me
           </h2>
-          <!-- Todo: one sentence that sums you up -->
           <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-            [One sentence about who you are and what you care about.]
+            I build reliable software and clean interfaces, and I like figuring
+            out how things work under the hood.
           </p>
         </div>
 
@@ -86,15 +83,14 @@
           class="mt-16 grid gap-10 md:grid-cols-12 md:gap-8 lg:mt-24"
           data-reveal-group
         >
-          <!-- Todo: your photo, 4:5 portrait (e.g. 1200 × 1500 px) -->
           <div
             class="overflow-hidden bg-placeholder md:col-span-5 lg:col-span-4 lg:col-start-4"
             data-reveal="about-image"
           >
             <img
               class="aspect-4/5 w-full object-cover"
-              src="/src/assets/avatar-placeholder.svg"
-              alt="Profile picture"
+              src="/src/assets/rutheesh.jpeg"
+              alt="Rutheesh Reddy"
               width="1200"
               height="1500"
               loading="lazy"
@@ -105,19 +101,23 @@
             data-reveal="about-text"
           >
             <p class="text-muted">
-              This is where you can describe about yourself. The more you
-              describe about yourself, the more chances you have!
+              I'm a Member of Technical Staff at Salesforce. I studied Computer
+              Science and Engineering at IIT Hyderabad, where I worked on
+              full-stack systems and machine-unlearning research. I previously
+              interned at Salesforce building a debug tool for internal network
+              troubleshooting.
             </p>
             <p class="text-muted">
-              Extra Information about you! like hobbies and your goals.
+              Outside of work I like tinkering with side projects, CI tooling
+              and anything that makes developers' lives easier.
             </p>
             <a
               class="btn btn-brand mt-2"
-              href="/assets/resume.pdf"
+              href="https://github.com/Rutheeshreddy"
               target="_blank"
               rel="noreferrer"
             >
-              View Resume
+              View GitHub
             </a>
           </div>
         </div>
@@ -136,30 +136,29 @@
             <span class="text-muted">(02)</span> Projects
           </h2>
           <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-            A selection of recent work, from idea to deploy.
+            A selection of work, from shipping software to published research.
           </p>
         </div>
 
         <div class="mt-16 space-y-24 lg:mt-24 lg:space-y-40">
-          <!-- Notice: each <article> is a project -->
+          <!-- Course Management System -->
           <article
             class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
             data-reveal-group
           >
-            <!-- Todo: project screenshot, 16:10 (e.g. 1600 × 1000 px or larger) -->
             <a
               class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
-              href="#!"
+              href="https://github.com/Rutheeshreddy/SWE-Project"
               target="_blank"
               rel="noreferrer"
               data-reveal="project-image"
             >
               <img
                 class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
-                src="/src/assets/project-placeholder.svg"
+                src="/src/assets/project-course.svg"
                 width="1600"
                 height="1000"
-                alt="Project Title 0 screenshot"
+                alt="Course management system dashboard"
                 loading="lazy"
               />
             </a>
@@ -167,94 +166,25 @@
               class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
               data-reveal="project-text"
             >
-              <p class="text-caption text-muted uppercase">2026</p>
+              <p class="text-caption text-muted uppercase">2025</p>
               <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 0
+                Course Management System
               </h3>
               <p class="text-muted">
-                Describe the project being very specific, you can use the
-                Twitter standard: no more than 280 characters: complement the
-                information: the skills learned or reinforced in its realization
-                and how you faced it, prove to be proactive in the search for
-                solutions.
-              </p>
-              <!-- Todo: the tools you used -->
-              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
-                <li>HTML</li>
-                <li>Tailwind CSS</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="mt-4 flex flex-wrap items-center gap-6">
-                <a
-                  class="btn btn-brand"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >See Live</a
-                >
-                <a
-                  class="link-underline font-medium"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Source Code</a
-                >
-              </div>
-            </div>
-          </article>
-          <!-- /END Project -->
-
-          <!-- Notice: each <article> is a project -->
-          <article
-            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
-            data-reveal-group
-          >
-            <a
-              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
-              href="#!"
-              target="_blank"
-              rel="noreferrer"
-              data-reveal="project-image"
-            >
-              <img
-                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
-                src="/src/assets/project-placeholder.svg"
-                width="1600"
-                height="1000"
-                alt="Project Title 1 screenshot"
-                loading="lazy"
-              />
-            </a>
-            <div
-              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
-              data-reveal="project-text"
-            >
-              <p class="text-caption text-muted uppercase">2026</p>
-              <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 1
-              </h3>
-              <p class="text-muted">
-                Demonstrate in this description the skills of a programmer: such
-                as having commitment, having perseverance and accepting
-                alternative solutions. Remember that being a portfolio you are
-                not selling the project, you are selling yourself, it reflects
-                the resources used: Frameworks, libraries, platforms, etc.
+                Full-stack course platform with separate admin, teacher and
+                student portals: course registration, grading, feedback and GPA
+                calculation behind JWT-authenticated Express APIs.
               </p>
               <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
                 <li>React</li>
-                <li>Node.js</li>
+                <li>Vite</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
               </ul>
               <div class="mt-4 flex flex-wrap items-center gap-6">
                 <a
                   class="btn btn-brand"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >See Live</a
-                >
-                <a
-                  class="link-underline font-medium"
-                  href="#!"
+                  href="https://github.com/Rutheeshreddy/SWE-Project"
                   target="_blank"
                   rel="noreferrer"
                   >Source Code</a
@@ -264,24 +194,24 @@
           </article>
           <!-- /END Project -->
 
-          <!-- Notice: each <article> is a project -->
+          <!-- Machine Unlearning Research -->
           <article
             class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
             data-reveal-group
           >
             <a
               class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
-              href="#!"
+              href="https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html"
               target="_blank"
               rel="noreferrer"
               data-reveal="project-image"
             >
               <img
                 class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
-                src="/src/assets/project-placeholder.svg"
+                src="/src/assets/project-portfolio.svg"
                 width="1600"
                 height="1000"
-                alt="Project Title 2 screenshot"
+                alt="Machine unlearning research illustration"
                 loading="lazy"
               />
             </a>
@@ -289,31 +219,83 @@
               class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
               data-reveal="project-text"
             >
-              <p class="text-caption text-muted uppercase">2026</p>
+              <p class="text-caption text-muted uppercase">CVPR 2025</p>
               <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 2
+                The Illusion of Unlearning
               </h3>
               <p class="text-muted">
-                If the project was collaborative, reflect it in this
-                description, that will demonstrate communication and/or
-                leadership skills. Additionally, if you made use of the mastery
-                of a second language, it will reflect on you professionalism.
+                Co-author of a CVPR 2025 paper on the unstable nature of machine
+                unlearning in text-to-image diffusion models, studying how
+                supposedly removed concepts can resurface.
               </p>
               <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
-                <li>Vue</li>
-                <li>Firebase</li>
+                <li>Research</li>
+                <li>Diffusion Models</li>
+                <li>Python</li>
               </ul>
               <div class="mt-4 flex flex-wrap items-center gap-6">
                 <a
                   class="btn btn-brand"
-                  href="#!"
+                  href="https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html"
                   target="_blank"
                   rel="noreferrer"
-                  >See Live</a
+                  >Read Paper</a
                 >
                 <a
                   class="link-underline font-medium"
-                  href="#!"
+                  href="https://github.com/DIL-IITH/TIU"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Inventure Website -->
+          <article
+            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
+            data-reveal-group
+          >
+            <a
+              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
+              href="https://github.com/Rutheeshreddy/jekyll-test2"
+              target="_blank"
+              rel="noreferrer"
+              data-reveal="project-image"
+            >
+              <img
+                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
+                src="/src/assets/project-inventure.svg"
+                width="1600"
+                height="1000"
+                alt="Inventure club website"
+                loading="lazy"
+              />
+            </a>
+            <div
+              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
+              data-reveal="project-text"
+            >
+              <p class="text-caption text-muted uppercase">2025</p>
+              <h3 class="text-3xl/tight font-medium tracking-tight">
+                Inventure Club Website
+              </h3>
+              <p class="text-muted">
+                A Jekyll site for IIT Hyderabad's yoga and contemplate club,
+                with events, team and resources pages, deployed on GitHub Pages
+                with a custom domain.
+              </p>
+              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
+                <li>Jekyll</li>
+                <li>HTML</li>
+                <li>GitHub Pages</li>
+              </ul>
+              <div class="mt-4 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/Rutheeshreddy/jekyll-test2"
                   target="_blank"
                   rel="noreferrer"
                   >Source Code</a
@@ -343,11 +325,12 @@
           <span class="text-paper/60">(03)</span> Contact
         </h2>
         <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-          [Put your call to action here]
+          Have a project, a question or just want to say hello? I'd love to hear
+          from you.
         </p>
         <p class="mt-6 lg:col-span-9 lg:col-start-4" data-reveal="contact-cta">
-          <a class="btn btn-light text-lg" href="mailto:example@email.com"
-            >Call to Action</a
+          <a class="btn btn-light text-lg" href="mailto:rutheeshreddychittepu@gmail.com"
+            >Get in touch</a
           >
         </p>
       </div>
@@ -355,50 +338,48 @@
     <!-- /END Contact Section -->
 
     <!-- **** Footer Section **** -->
-    <!-- Icons: Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0) -->
     <footer class="on-dark bg-ink px-6 pb-10 text-paper md:px-10 lg:px-16">
       <div
         class="mx-auto flex max-w-7xl flex-col gap-8 border-t border-paper/15 pt-8 md:flex-row md:items-center md:justify-between"
       >
-        <!-- Notice: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
         <p class="text-sm text-paper/60">
-          © 2026 - Template developed by
+          © 2026 Rutheesh Reddy &middot; Built with
           <a
             class="link-underline text-paper"
-            href="https://github.com/cobiwave"
+            href="https://github.com/cobiwave/simplefolio"
             target="_blank"
             rel="noreferrer"
-            >Jacobo Martínez</a
+            >Simplefolio</a
           >
         </p>
 
         <div class="flex items-center gap-2">
-          <!-- Todo: put your social profile links in each href -->
           <ul class="flex gap-1">
             <li>
               <a
                 class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="X (Twitter)"
+                href="mailto:rutheeshreddychittepu@gmail.com"
+                aria-label="Email"
               >
                 <svg
                   class="size-5"
-                  viewBox="0 0 448 512"
-                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path
-                    d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"
-                  />
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m2 7 10 7 10-7" />
                 </svg>
               </a>
             </li>
             <li>
               <a
                 class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
+                href="https://linkedin.com/in/rutheesh-reddy"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
@@ -418,7 +399,7 @@
             <li>
               <a
                 class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
+                href="https://github.com/Rutheeshreddy"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
@@ -455,28 +436,6 @@
           </a>
         </div>
       </div>
-
-      <!-- TO DO: remove this entire paragraph once you finish your portfolio -->
-      <p class="mx-auto mt-8 max-w-7xl">
-        <a
-          class="github-button"
-          href="https://github.com/cobiwave/simplefolio/fork"
-          data-icon="octicon-repo-forked"
-          data-size="large"
-          data-show-count="true"
-          aria-label="Fork cobiwave/simplefolio on GitHub"
-          >Fork</a
-        >
-        <a
-          class="github-button"
-          href="https://github.com/cobiwave/simplefolio"
-          data-icon="octicon-star"
-          data-size="large"
-          data-show-count="true"
-          aria-label="Star cobiwave/simplefolio on GitHub"
-          >Star</a
-        >
-      </p>
     </footer>
     <!-- /END Footer Section -->
   </body>

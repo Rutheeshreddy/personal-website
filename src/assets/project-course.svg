@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#171717"/>
+  <rect x="120" y="120" width="1360" height="760" rx="24" fill="#1f1f1f" stroke="#3a3a3a" stroke-width="2"/>
+  <rect x="120" y="120" width="1360" height="90" rx="24" fill="#252525"/>
+  <circle cx="175" cy="165" r="12" fill="#5aa9e6"/>
+  <circle cx="215" cy="165" r="12" fill="#e0b54a"/>
+  <circle cx="255" cy="165" r="12" fill="#7bc47f"/>
+  <rect x="180" y="270" width="300" height="540" rx="16" fill="#292929"/>
+  <rect x="520" y="270" width="480" height="250" rx="16" fill="#2d2d2d"/>
+  <rect x="520" y="560" width="480" height="250" rx="16" fill="#2d2d2d"/>
+  <rect x="1040" y="270" width="380" height="540" rx="16" fill="#292929"/>
+  <rect x="210" y="310" width="180" height="18" rx="9" fill="#5aa9e6"/>
+  <rect x="210" y="360" width="130" height="14" rx="7" fill="#5a5a5a"/>
+  <rect x="210" y="400" width="160" height="14" rx="7" fill="#5a5a5a"/>
+  <rect x="210" y="440" width="120" height="14" rx="7" fill="#5a5a5a"/>
+  <rect x="570" y="320" width="260" height="18" rx="9" fill="#e0b54a"/>
+  <rect x="570" y="370" width="360" height="12" rx="6" fill="#4f4f4f"/>
+  <rect x="570" y="410" width="320" height="12" rx="6" fill="#4f4f4f"/>
+  <rect x="570" y="610" width="260" height="18" rx="9" fill="#7bc47f"/>
+  <rect x="570" y="660" width="360" height="12" rx="6" fill="#4f4f4f"/>
+  <rect x="570" y="700" width="300" height="12" rx="6" fill="#4f4f4f"/>
+  <rect x="1090" y="320" width="240" height="18" rx="9" fill="#c78bd6"/>
+  <rect x="1090" y="370" width="260" height="12" rx="6" fill="#4f4f4f"/>
+  <rect x="1090" y="410" width="220" height="12" rx="6" fill="#4f4f4f"/>
+  <text x="800" y="930" fill="#9a9a9a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" letter-spacing="6" text-anchor="middle">COURSE MANAGEMENT</text>
+</svg>
