@@ -1,0 +1,26 @@
+---
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "../config";
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-8 border-t border-base-200">
+  <div
+    class="mx-auto flex max-w-4xl flex-col gap-4 px-6 py-8 text-sm text-base-content/60 sm:flex-row sm:items-center sm:justify-between"
+  >
+    <p>
+      &copy; {year} Rutheesh Reddy &middot; Built with
+      <a
+        href="https://astro.build"
+        target="_blank"
+        rel="noreferrer"
+        class="font-medium text-base-content/80 hover:text-blue-600">Astro</a
+      >
+    </p>
+    <nav class="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Footer links">
+      <a href={`mailto:${EMAIL}`} class="hover:text-blue-600">Email</a>
+      <a href={GITHUB_URL} target="_blank" rel="noreferrer" class="hover:text-blue-600">GitHub</a>
+      <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" class="hover:text-blue-600">LinkedIn</a>
+      <a href="/rss.xml" class="hover:text-blue-600">RSS</a>
+    </nav>
+  </div>
+</footer>

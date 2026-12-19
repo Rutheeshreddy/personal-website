@@ -1,0 +1,20 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #1552ff;
+  color: #ffffff;
+}
+
+.time-line-container > div:last-child .education__line {
+  display: none;
+}
+
+.time-line-container > div:last-child > div:last-child {
+  padding-bottom: 0;
+}

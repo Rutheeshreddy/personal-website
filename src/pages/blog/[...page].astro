@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import HorizontalCard from "../../components/HorizontalCard.astro";
+import { getCollection } from "astro:content";
+import createSlug from "../../lib/createSlug";
+
+export async function getStaticPaths({ paginate }) {
+  const posts = await getCollection("blog");
+  posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  return paginate(posts, { pageSize: 10 });
+}
+
+const { page } = Astro.props;
+---
+
+<BaseLayout
+  title="Blog | Rutheesh Reddy"
+  description="Notes on software, systems, networking, and research by Rutheesh Reddy."
+>
+  <header class="max-w-2xl">
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Writing</p>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Blog</h1>
+    <p class="mt-3 text-base-content/70 md:text-lg">
+      Notes on software, systems, networking, and research.
+    </p>
+  </header>
+
+  {
+    page.data.length === 0 ? (
+      <div class="mt-8 rounded-2xl border border-base-300 bg-base-200/60 p-6">
+        <p class="font-semibold">No posts yet</p>
+        <p class="mt-1 text-sm text-base-content/70">
+          Check back later for notes on software, systems, and research.
+        </p>
+      </div>
+    ) : (
+      <div class="mt-8 grid gap-4">
+        {page.data.map((post) => (
+          <HorizontalCard
+            title={post.data.title}
+            img={post.data.heroImage}
+            desc={post.data.description}
+            url={"/blog/" + createSlug(post.data.title, post.slug) + "/"}
+            target="_self"
+            linkLabel="Read post"
+            badge={post.data.badge}
+            tags={post.data.tags}
+          />
+        ))}
+      </div>
+    )
+  }
+
+  <div class="mt-6 flex justify-between">
+    {
+      page.url.prev ? (
+        <a href={page.url.prev} class="btn btn-ghost">
+          &larr; Newer posts
+        </a>
+      ) : (
+        <span />
+      )
+    }
+    {
+      page.url.next ? (
+        <a href={page.url.next} class="btn btn-ghost">
+          Older posts &rarr;
+        </a>
+      ) : (
+        <span />
+      )
+    }
+  </div>
+</BaseLayout>

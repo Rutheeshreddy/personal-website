@@ -1,0 +1,100 @@
+---
+const {
+  title,
+  img,
+  desc,
+  url,
+  badge,
+  tags,
+  target = "_blank",
+  linkLabel = "View project",
+  tagBase = "/blog/tag",
+} = Astro.props;
+
+const linkTarget = target === "_blank" ? "_blank" : undefined;
+const linkRel = target === "_blank" ? "noopener noreferrer" : undefined;
+---
+
+<article
+  class="group flex flex-col gap-5 rounded-2xl border border-base-300/70 bg-base-100 p-5 transition duration-200 hover:border-base-300 hover:shadow-md sm:flex-row"
+>
+  {
+    img && (
+      <div class="aspect-[16/10] w-full shrink-0 self-start overflow-hidden rounded-xl border border-base-200 bg-base-200 sm:w-56">
+        {url ? (
+          <a href={url} target={linkTarget} rel={linkRel} tabindex="-1" aria-hidden="true">
+            <img
+              src={img}
+              alt={title}
+              width="750"
+              height="422"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+            />
+          </a>
+        ) : (
+          <img
+            src={img}
+            alt={title}
+            width="750"
+            height="422"
+            loading="lazy"
+            decoding="async"
+            class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+          />
+        )}
+      </div>
+    )
+  }
+
+  <div class="min-w-0 grow">
+    <div class="flex flex-wrap items-center gap-2">
+      <h3 class="text-xl font-bold tracking-tight">
+        {
+          url ? (
+            <a
+              href={url}
+              target={linkTarget}
+              rel={linkRel}
+              class="transition-colors hover:text-blue-600"
+            >
+              {title}
+            </a>
+          ) : (
+            title
+          )
+        }
+      </h3>
+      {badge && <span class="badge badge-secondary badge-sm">{badge}</span>}
+    </div>
+
+    {desc && <p class="mt-2 leading-relaxed text-base-content/70">{desc}</p>}
+
+    <div class="mt-4 flex flex-wrap items-center gap-2">
+      {
+        tags &&
+          tags.map((tag) => (
+            <a
+              href={`${tagBase.replace(/\/$/, "")}/${tag}/`}
+              class="badge badge-outline badge-sm transition-colors hover:border-blue-600 hover:text-blue-600"
+            >
+              {tag}
+            </a>
+          ))
+      }
+      {
+        url && (
+          <a
+            href={url}
+            target={linkTarget}
+            rel={linkRel}
+            class="ml-auto text-sm font-medium text-blue-600 hover:underline"
+          >
+            {linkLabel} &rarr;
+          </a>
+        )
+      }
+    </div>
+  </div>
+</article>

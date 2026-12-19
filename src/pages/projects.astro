@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HorizontalCard from "../components/HorizontalCard.astro";
+---
+
+<BaseLayout
+  title="Projects | Rutheesh Reddy"
+  description="Selected software, security, and research projects by Rutheesh Reddy."
+>
+  <header class="max-w-2xl">
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Work</p>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Projects</h1>
+    <p class="mt-3 text-base-content/70 md:text-lg">
+      A selection of things I've built and researched, from production networking to security and
+      systems programming.
+    </p>
+  </header>
+
+  <section class="mt-8">
+    <h2 class="text-2xl font-bold tracking-tight">Selected projects</h2>
+    <div class="mt-4 grid gap-4">
+      <HorizontalCard
+        title="Machine Unlearning in Text-to-Image Diffusion Models"
+        img="/project-portfolio.png"
+        desc="Co-authored a CVPR 2025 paper, “The Illusion of Unlearning: The Unstable Nature of Machine Unlearning in Text-to-Image Diffusion Models.” Conducted an empirical study showing that unlearned concepts can re-emerge after fine-tuning, even with general or unrelated prompts, and developed evaluation measures to analyze the stability of existing unlearning techniques."
+        url="https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html"
+        badge="CVPR 2025"
+        linkLabel="Read paper"
+      />
+      <HorizontalCard
+        title="NetSec — Secure Profile Platform"
+        img="/project-netsec.png"
+        desc="Designed and developed a security-focused web application with defense-in-depth against common web vulnerabilities, including SQL injection, XSS, CSRF, broken authentication, and unauthorized access. Implemented secure input handling, authentication, authorization, database access controls, and application-level protections; containerized the app and database using Docker and Docker Compose."
+        url="https://github.com/Rutheeshreddy/NetSec"
+        badge="Network security · 2025"
+        linkLabel="View on GitHub"
+      />
+      <HorizontalCard
+        title="Resource Sharing and Synchronization"
+        img="/project-resource.png"
+        desc="Implemented a multithreaded OS-level simulation to analyze race conditions, synchronization, and resource contention, modeling a producer–consumer interaction between an ice cream vendor and multiple families. Ensured concurrency correctness using C++ threads, mutexes, and semaphores, enforcing mutual exclusion and coordination under concurrent execution."
+        badge="Course project · 2023"
+      />
+    </div>
+  </section>
+
+  <section class="mt-12 border-t border-base-200 pt-8">
+    <h2 class="text-2xl font-bold tracking-tight">More projects</h2>
+    <div class="mt-4 grid gap-4">
+      <HorizontalCard
+        title="Course Management System"
+        img="/project-course.png"
+        desc="Full-stack course platform with admin, teacher, and student portals. Built with React, Vite, Express, PostgreSQL, and JWT authentication, with course registration, grading, feedback, and GPA calculation."
+        url="https://github.com/Rutheeshreddy/SWE-Project"
+        badge="Full-stack"
+        linkLabel="View on GitHub"
+      />
+      <HorizontalCard
+        title="Inventure Club Website"
+        img="/project-inventure.png"
+        desc="A Jekyll site for IIT Hyderabad's yoga and contemplate club, including events, team, and resources pages, deployed on GitHub Pages."
+        url="https://github.com/Rutheeshreddy/jekyll-test2"
+        badge="GitHub Pages"
+        linkLabel="View on GitHub"
+      />
+    </div>
+  </section>
+</BaseLayout>

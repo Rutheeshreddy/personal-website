@@ -1,0 +1,73 @@
+---
+import { type BlogSchema } from "../content/config";
+import BaseLayout from "./BaseLayout.astro";
+import dayjs from "dayjs";
+import localizedFormat from "dayjs/plugin/localizedFormat";
+
+export interface Props extends BlogSchema {}
+
+const {
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  heroImage,
+  badge,
+  tags = [],
+} = Astro.props;
+dayjs.extend(localizedFormat);
+const displayDate = dayjs(pubDate).format("LL");
+---
+
+<BaseLayout
+  title={`${title} | Rutheesh Reddy`}
+  description={description}
+  image={heroImage}
+  ogType="article"
+>
+  <article class="mx-auto max-w-3xl">
+    <a
+      href="/blog/"
+      class="inline-flex items-center gap-1.5 text-sm font-medium text-base-content/60 transition-colors hover:text-blue-600"
+    >
+      <span aria-hidden="true">&larr;</span> Back to blog
+    </a>
+
+    {
+      heroImage && (
+        <img
+          src={heroImage}
+          alt={title}
+          width="1200"
+          height="630"
+          class="mt-6 aspect-[1200/630] w-full rounded-2xl border border-base-200 object-cover"
+        />
+      )
+    }
+
+    <header class="mt-8">
+      <h1 class="text-3xl font-bold leading-tight tracking-tight md:text-4xl">{title}</h1>
+      <div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-base-content/60">
+        <time datetime={pubDate.toISOString()}>{displayDate}</time>
+        {badge && <span class="badge badge-secondary badge-sm">{badge}</span>}
+        {
+          tags?.map((tag) => (
+            <a
+              href={`/blog/tag/${tag}/`}
+              class="badge badge-outline badge-sm transition-colors hover:border-blue-600 hover:text-blue-600"
+            >
+              {tag}
+            </a>
+          ))
+        }
+      </div>
+      {updatedDate && <p class="mt-2 text-sm text-base-content/60">Last updated on {updatedDate}</p>}
+    </header>
+
+    <div class="divider my-6"></div>
+
+    <div class="prose prose-base max-w-none prose-headings:tracking-tight prose-a:text-blue-600 md:prose-lg">
+      <slot />
+    </div>
+  </article>
+</BaseLayout>

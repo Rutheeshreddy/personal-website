@@ -1,76 +1,213 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import TimeLineElement from "../components/cv/TimeLine.astro";
+import { EMAIL, RESUME_URL } from "../config";
 ---
 
-<BaseLayout title="Resume" sideBarActiveItemID="cv">
-  <div class="mb-5 flex justify-between items-center">
-    <div class="text-3xl w-full font-bold">Profile</div>
-    <a href="mailto:rutheeshreddychittepu@gmail.com" class="btn btn-sm btn-outline">Contact Me</a>
-  </div>
+<BaseLayout
+  title="CV | Rutheesh Reddy"
+  description="CV of Rutheesh Reddy — software engineer at Salesforce and IIT Hyderabad CSE graduate."
+>
+  <header class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Curriculum vitae</p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight md:text-4xl">Rutheesh Reddy</h1>
+      <p class="mt-2 text-base-content/70">
+        Software Engineer &middot; Member of Technical Staff at Salesforce
+      </p>
+    </div>
+    <a href={RESUME_URL} target="_blank" rel="noreferrer" class="btn btn-neutral shrink-0">
+      Download PDF
+    </a>
+  </header>
 
-  <div class="mb-10 text-justify">
-    Member of Technical Staff at Salesforce and B.Tech CSE graduate from IIT Hyderabad ('25). Experienced in building robust networking platforms across Go-based control planes and Open vSwitch (OVS) dataplanes. Passionate about systems engineering, reliable distributed software, and empirical research in machine learning.
-  </div>
+  <section class="mt-10 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Profile</h2>
+    <p class="mt-3 max-w-3xl leading-relaxed text-base-content/75">
+      Member of Technical Staff at Salesforce and a B.Tech Computer Science and Engineering
+      graduate from IIT Hyderabad ('25). I work across a Go-based control plane and Open vSwitch
+      (OVS) dataplane for a private connectivity platform. I'm interested in systems, networking,
+      and applied machine learning research.
+    </p>
+  </section>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Education</div>
-  </div>
+  <section class="mt-10 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Experience</h2>
+    <div class="time-line-container mt-5">
+      <TimeLineElement
+        title="Member of Technical Staff (MTS SDE-2) · Salesforce"
+        subtitle="Aug 2026 – Present · Hyderabad, India"
+      >
+        <ul class="list-disc space-y-2 pl-4">
+          <li>Promoted from Associate Member of Technical Staff (AMTS) in August 2026.</li>
+        </ul>
+      </TimeLineElement>
 
-  <div class="time-line-container grid gap-4 mb-10">
-    <TimeLineElement
-      title="B.Tech in Computer Science and Engineering"
-      subtitle="Nov 2021 – May 2025 at Indian Institute of Technology, Hyderabad | GPA: 9.14 / 10.0"
-    >
-      Scholastic achievements: JEE Advanced 2021 AIR 413 (Open Category), JEE Mains 2021 AIR 494 (Open Category), KVPY Scholar 2020.
-    </TimeLineElement>
-  </div>
+      <TimeLineElement
+        title="Associate Member of Technical Staff (AMTS) · Salesforce"
+        subtitle="Jun 2025 – Jul 2026 · Hyderabad, India"
+      >
+        <ul class="list-disc space-y-2 pl-4">
+          <li>
+            Developed and delivered networking features end-to-end for a private connectivity
+            platform, working across a Go-based control plane and Open vSwitch (OVS) dataplane
+            with concurrent and multithreaded components.
+          </li>
+          <li>
+            Owned engineering epics from design through production delivery, resolved critical
+            networking issues, and collaborated across teams to troubleshoot enterprise-scale
+            public cloud network configurations.
+          </li>
+        </ul>
+      </TimeLineElement>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Experience</div>
-  </div>
+      <TimeLineElement
+        title="AMTS Intern · Salesforce"
+        subtitle="May 2024 – Jul 2024 · Hyderabad, India"
+      >
+        <ul class="list-disc space-y-2 pl-4">
+          <li>
+            Designed an API for remote, on-demand execution of network debugging commands and
+            collection of command outputs, enabling engineers to diagnose networking issues without
+            direct access to underlying infrastructure.
+          </li>
+          <li>
+            Worked across the Go control plane and OVS dataplane, gaining hands-on experience with
+            network virtualization, packet forwarding, and concurrent systems in a production
+            networking environment.
+          </li>
+        </ul>
+      </TimeLineElement>
+    </div>
+  </section>
 
-  <div class="time-line-container mb-10">
-    <TimeLineElement
-      title="Member of Technical Staff (MTS SDE-2)"
-      subtitle="June 2025 – Present at Salesforce, Hyderabad"
-    >
-      <ul class="list-disc ml-4 space-y-2 mt-2">
-        <li>Promoted to MTS (SDE-2) in August 2026 after delivering core private connectivity infrastructure.</li>
-        <li>Developed and delivered networking features end-to-end for a private connectivity platform, working across a Go-based control plane and Open vSwitch (OVS) dataplane with concurrent and multithreaded components.</li>
-        <li>Owned engineering epics from design through production delivery, resolved critical networking issues, and collaborated across teams to troubleshoot enterprise-scale public cloud network configurations.</li>
-      </ul>
-    </TimeLineElement>
+  <section class="mt-4 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Education</h2>
+    <div class="time-line-container mt-5">
+      <TimeLineElement
+        title="B.Tech in Computer Science and Engineering · IIT Hyderabad"
+        subtitle="Nov 2021 – May 2025 · GPA: 9.14 / 10.0"
+      />
+    </div>
+  </section>
 
-    <TimeLineElement
-      title="AMTS Intern"
-      subtitle="May 2024 – July 2024 at Salesforce, Hyderabad"
-    >
-      <ul class="list-disc ml-4 space-y-2 mt-2">
-        <li>Designed an API for remote, on-demand execution of network debugging commands and collection of command outputs, enabling engineers to diagnose networking issues without direct infrastructure access.</li>
-        <li>Worked across the Go control plane and OVS dataplane, gaining hands-on experience with network virtualization, packet forwarding, and concurrent systems in a production networking environment.</li>
-      </ul>
-    </TimeLineElement>
-  </div>
+  <section class="mt-4 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Projects</h2>
+    <div class="mt-5 space-y-7">
+      <div>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <h3 class="font-semibold leading-snug">
+            <a
+              href="https://openaccess.thecvf.com/content/CVPR2025/html/George_The_Illusion_of_Unlearning_The_Unstable_Nature_of_Machine_Unlearning_CVPR_2025_paper.html"
+              target="_blank"
+              rel="noreferrer"
+              class="hover:text-blue-600">Machine Unlearning in Text-to-Image Diffusion Models</a
+            >
+          </h3>
+          <span class="text-sm text-base-content/55">Aug 2024 – Nov 2024</span>
+        </div>
+        <p class="mt-1 text-sm text-base-content/60">Undergraduate Researcher · CVPR 2025</p>
+        <ul class="mt-2 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-base-content/75">
+          <li>
+            Co-authored a CVPR 2025 paper, “The Illusion of Unlearning: The Unstable Nature of
+            Machine Unlearning in Text-to-Image Diffusion Models,” investigating the stability of
+            concept unlearning in text-to-image diffusion models.
+          </li>
+          <li>
+            Conducted an empirical study demonstrating that unlearned concepts can re-emerge after
+            fine-tuning, even with general or unrelated prompts, exposing an instability in
+            existing machine unlearning methods.
+          </li>
+          <li>
+            Developed evaluation measures to systematically analyze the stability of existing
+            unlearning techniques and investigated explanations for the instability of
+            mapping-based approaches.
+          </li>
+        </ul>
+      </div>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Scholastic Achievements</div>
-  </div>
+      <div>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <h3 class="font-semibold leading-snug">
+            <a
+              href="https://github.com/Rutheeshreddy/NetSec"
+              target="_blank"
+              rel="noreferrer"
+              class="hover:text-blue-600">NetSec — Secure Profile Platform</a
+            >
+          </h3>
+          <span class="text-sm text-base-content/55">Apr 2025</span>
+        </div>
+        <p class="mt-1 text-sm text-base-content/60">Network Security</p>
+        <ul class="mt-2 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-base-content/75">
+          <li>
+            Designed and developed a security-focused web application with defense-in-depth against
+            common web vulnerabilities, including SQL injection, XSS, CSRF, broken authentication,
+            and unauthorized access.
+          </li>
+          <li>
+            Implemented secure input handling, authentication, authorization, database access
+            controls, and application-level protections to harden the system.
+          </li>
+          <li>
+            Containerized the application and database using Docker and Docker Compose, with
+            automated scripts for database initialization and permission configuration.
+          </li>
+        </ul>
+      </div>
 
-  <ul class="list-disc mx-6 mb-10 grid gap-2">
-    <li><strong>JEE Advanced 2021:</strong> Secured AIR 413 in the Open Category.</li>
-    <li><strong>JEE Mains 2021:</strong> Secured AIR 494 in the Open Category.</li>
-    <li><strong>KVPY 2020:</strong> Selected as a KVPY Scholar in 2020.</li>
-  </ul>
+      <div>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <h3 class="font-semibold leading-snug">Resource Sharing and Synchronization</h3>
+          <span class="text-sm text-base-content/55">Feb 2023</span>
+        </div>
+        <p class="mt-1 text-sm text-base-content/60">Course Project · Prof. Sathya Peri</p>
+        <ul class="mt-2 list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-base-content/75">
+          <li>
+            Implemented a multithreaded OS-level simulation to analyze race conditions,
+            synchronization, and resource contention, modeling a producer–consumer interaction
+            between an ice cream vendor and multiple families.
+          </li>
+          <li>
+            Ensured concurrency correctness using C++ threads, mutexes, and semaphores, enforcing
+            mutual exclusion and coordination under concurrent execution.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Technical Skills</div>
-  </div>
+  <section class="mt-10 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Technical skills</h2>
+    <dl class="mt-4 grid gap-x-6 gap-y-3 text-sm sm:grid-cols-[8rem_1fr]">
+      <dt class="font-semibold">Languages</dt>
+      <dd class="text-base-content/75">
+        Golang, C, C++, Java, Python, Terraform, PHP, RISC-V Assembly, P4
+      </dd>
+      <dt class="font-semibold">Frontend</dt>
+      <dd class="text-base-content/75">React, TailwindCSS, HTML, CSS</dd>
+      <dt class="font-semibold">Backend</dt>
+      <dd class="text-base-content/75">Node.js, Spring</dd>
+      <dt class="font-semibold">Others</dt>
+      <dd class="text-base-content/75">
+        OVS, AWS, GCP, Jenkins, Kubernetes, Git/GitHub, LaTeX, Wireshark, SolidEdge
+      </dd>
+    </dl>
+  </section>
 
-  <div class="mb-10 space-y-3">
-    <div><strong>Languages:</strong> Golang, C, C++, Java, Python, Terraform, PHP, RISC-V Assembly, P4</div>
-    <div><strong>Frontend:</strong> React, TailwindCSS, HTML, CSS</div>
-    <div><strong>Backend:</strong> Node.js, Spring</div>
-    <div><strong>Infrastructure & Tools:</strong> OVS, AWS, GCP, Jenkins, Kubernetes, Git / GitHub, LaTeX, Wireshark, SolidEdge</div>
-  </div>
+  <section class="mt-10 border-t border-base-200 pt-8">
+    <h2 class="text-xl font-bold tracking-tight">Scholastic achievements</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-base-content/75">
+      <li><strong class="font-semibold text-base-content">JEE Advanced 2021:</strong> AIR 413 in the Open Category.</li>
+      <li><strong class="font-semibold text-base-content">JEE Mains 2021:</strong> AIR 494 in the Open Category.</li>
+      <li><strong class="font-semibold text-base-content">KVPY 2020:</strong> Selected as a KVPY Scholar.</li>
+    </ul>
+  </section>
+
+  <section class="mt-10 border-t border-base-200 pt-8">
+    <div class="flex flex-wrap items-center gap-3">
+      <a href={RESUME_URL} target="_blank" rel="noreferrer" class="btn btn-neutral">Download CV</a>
+      <a href={`mailto:${EMAIL}`} class="btn btn-outline">Email me</a>
+    </div>
+  </section>
 </BaseLayout>

@@ -1,0 +1,81 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import HorizontalCard from "@components/HorizontalCard.astro";
+import { getCollection } from "astro:content";
+import createSlug from "../../../../lib/createSlug";
+
+export async function getStaticPaths({ paginate }) {
+  const all_posts = await getCollection("blog");
+  const all_tags = [...new Set(all_posts.flatMap((post) => post.data.tags || []))];
+
+  return all_tags.flatMap((tag) => {
+    const filtered_posts = all_posts
+      .filter((post) => post.data.tags?.includes(tag))
+      .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+    return paginate(filtered_posts, {
+      params: { tag },
+      pageSize: 10,
+    });
+  });
+}
+
+const { page } = Astro.props;
+const { tag } = Astro.params;
+---
+
+<BaseLayout
+  title={`Posts tagged "${tag}" | Rutheesh Reddy`}
+  description={`Blog posts by Rutheesh Reddy tagged "${tag}".`}
+>
+  <header class="max-w-2xl">
+    <a
+      href="/blog/"
+      class="inline-flex items-center gap-1.5 text-sm font-medium text-base-content/60 transition-colors hover:text-blue-600"
+    >
+      <span aria-hidden="true">&larr;</span> All posts
+    </a>
+    <p class="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Tag</p>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight md:text-4xl">#{tag}</h1>
+    <p class="mt-3 text-base-content/70">
+      {page.data.length} {page.data.length === 1 ? "post" : "posts"} tagged with &ldquo;{tag}&rdquo;.
+    </p>
+  </header>
+
+  <div class="mt-8 grid gap-4">
+    {
+      page.data.map((post) => (
+        <HorizontalCard
+          title={post.data.title}
+          img={post.data.heroImage}
+          desc={post.data.description}
+          url={"/blog/" + createSlug(post.data.title, post.slug) + "/"}
+          target="_self"
+          linkLabel="Read post"
+          badge={post.data.badge}
+          tags={post.data.tags}
+        />
+      ))
+    }
+  </div>
+
+  <div class="mt-6 flex justify-between">
+    {
+      page.url.prev ? (
+        <a href={page.url.prev} class="btn btn-ghost">
+          &larr; Newer posts
+        </a>
+      ) : (
+        <span />
+      )
+    }
+    {
+      page.url.next ? (
+        <a href={page.url.next} class="btn btn-ghost">
+          Older posts &rarr;
+        </a>
+      ) : (
+        <span />
+      )
+    }
+  </div>
+</BaseLayout>
