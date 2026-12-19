@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TimeLineElement from "../components/cv/TimeLine.astro";
+---
+
+<BaseLayout title="Resume" sideBarActiveItemID="cv">
+  <div class="mb-5 flex justify-between items-center">
+    <div class="text-3xl w-full font-bold">Profile</div>
+    <a href="mailto:rutheeshreddychittepu@gmail.com" class="btn btn-sm btn-outline">Contact Me</a>
+  </div>
+
+  <div class="mb-10 text-justify">
+    Member of Technical Staff at Salesforce and B.Tech CSE graduate from IIT Hyderabad ('25). Experienced in building robust networking platforms across Go-based control planes and Open vSwitch (OVS) dataplanes. Passionate about systems engineering, reliable distributed software, and empirical research in machine learning.
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Education</div>
+  </div>
+
+  <div class="time-line-container grid gap-4 mb-10">
+    <TimeLineElement
+      title="B.Tech in Computer Science and Engineering"
+      subtitle="Nov 2021 – May 2025 at Indian Institute of Technology, Hyderabad | GPA: 9.14 / 10.0"
+    >
+      Scholastic achievements: JEE Advanced 2021 AIR 413 (Open Category), JEE Mains 2021 AIR 494 (Open Category), KVPY Scholar 2020.
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Experience</div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="Member of Technical Staff (MTS SDE-2)"
+      subtitle="June 2025 – Present at Salesforce, Hyderabad"
+    >
+      <ul class="list-disc ml-4 space-y-2 mt-2">
+        <li>Promoted to MTS (SDE-2) in August 2026 after delivering core private connectivity infrastructure.</li>
+        <li>Developed and delivered networking features end-to-end for a private connectivity platform, working across a Go-based control plane and Open vSwitch (OVS) dataplane with concurrent and multithreaded components.</li>
+        <li>Owned engineering epics from design through production delivery, resolved critical networking issues, and collaborated across teams to troubleshoot enterprise-scale public cloud network configurations.</li>
+      </ul>
+    </TimeLineElement>
+
+    <TimeLineElement
+      title="AMTS Intern"
+      subtitle="May 2024 – July 2024 at Salesforce, Hyderabad"
+    >
+      <ul class="list-disc ml-4 space-y-2 mt-2">
+        <li>Designed an API for remote, on-demand execution of network debugging commands and collection of command outputs, enabling engineers to diagnose networking issues without direct infrastructure access.</li>
+        <li>Worked across the Go control plane and OVS dataplane, gaining hands-on experience with network virtualization, packet forwarding, and concurrent systems in a production networking environment.</li>
+      </ul>
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Scholastic Achievements</div>
+  </div>
+
+  <ul class="list-disc mx-6 mb-10 grid gap-2">
+    <li><strong>JEE Advanced 2021:</strong> Secured AIR 413 in the Open Category.</li>
+    <li><strong>JEE Mains 2021:</strong> Secured AIR 494 in the Open Category.</li>
+    <li><strong>KVPY 2020:</strong> Selected as a KVPY Scholar in 2020.</li>
+  </ul>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Technical Skills</div>
+  </div>
+
+  <div class="mb-10 space-y-3">
+    <div><strong>Languages:</strong> Golang, C, C++, Java, Python, Terraform, PHP, RISC-V Assembly, P4</div>
+    <div><strong>Frontend:</strong> React, TailwindCSS, HTML, CSS</div>
+    <div><strong>Backend:</strong> Node.js, Spring</div>
+    <div><strong>Infrastructure & Tools:</strong> OVS, AWS, GCP, Jenkins, Kubernetes, Git / GitHub, LaTeX, Wireshark, SolidEdge</div>
+  </div>
+</BaseLayout>
